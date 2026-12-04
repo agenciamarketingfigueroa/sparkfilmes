@@ -1,1 +1,4 @@
 .DS_Store
+
+# Dados pessoais locais; não versionar nem publicar
+.private/
